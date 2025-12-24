@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Application Form</title>
+</head>
+
+<body>
+    <div class="container">
+        <h2>Exam Application Form</h2>
+
+        <form id="examForm">
+
+            <!-- Personal Details -->
+            <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="registerNumber">Register Number</label>
+                <input type="text" id="registerNumber" required>
+            </div>
+
+            <div class="form-group">
+                <label for="dob">Date of Birth</label>
+                <input type="date" id="dob" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="mobile">Mobile Number</label>
+                <input type="tel" id="mobile" pattern="[0-9]{10}" required>
+            </div>
+
+            <!-- Exam Details -->
+            <div class="form-group">
+                <label for="slot">Exam Date Slot</label>
+                <select id="slot" required>
+                    <option value="">Select</option>
+                    <option value="Morning">Morning</option>
+                    <option value="Afternoon">Afternoon</option>
+                    <option value="Evening">Evening</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="language">Language Medium</label>
+                <select id="language" required>
+                    <option value="">Select</option>
+                    <option value="English">English</option>
+                    <option value="Tamil">Tamil</option>
+                    <option value="Hindi">Hindi</option>
+                    <option value="Malayalam">Malayalam</option>
+                    <option value="Telugu">Telugu</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="category">Category</label>
+                <select id="category" required>
+                    <option value="">Select</option>
+                    <option value="General">General</option>
+                    <option value="OBC">OBC</option>
+                    <option value="SC">SC</option>
+                    <option value="ST">ST</option>
+                    <option value="BC">BC</option>
+                    <option value="BCM">BCM</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="center">Preferred Exam Center</label>
+                <select id="center" required>
+                    <option value="">Select</option>
+                    <option value="Chennai">Chennai</option>
+                    <option value="Bangalore">Bangalore</option>
+                    <option value="Hyderabad">Hyderabad</option>
+                    <option value="Delhi">Delhi</option>
+                    <option value="Telangana">Telangana</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="photo">Upload Photograph</label>
+                <input type="file" id="photo" accept="image/*" required>
+            </div>
+
+            <div class="form-group checkbox">
+                <input type="checkbox" id="declaration" required>
+                <label for="declaration">
+                    I declare that the information provided is correct
+                </label>
+            </div>
+
+            <button type="submit">Submit Application</button>
+            <p id="message"></p>
+
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
